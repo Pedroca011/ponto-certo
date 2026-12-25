@@ -36,7 +36,17 @@
       ],
       "@maplibre/maplibre-react-native",
       "expo-asset",
-      "expo-sqlite"
+      "expo-sqlite",
+      "expo-location",
+      {
+        "locationWhenInUsePermission": "O Ponto Certo usa sua localização para mostrar sua posição no mapa e os pontos próximos.",
+        "locationAlwaysAndWhenInUsePermission": "O Ponto Certo precisa acessar sua localização em segundo plano para tocar o alarme quando você chegar perto do seu ponto.",
+        "locationFullAccuracyPermission": "O Ponto Certo usa localização precisa para disparar o alarme no ponto exato.",
+        "isIosBackgroundLocationEnabled": true,
+        "isAndroidBackgroundLocationEnabled": true,
+        "isAndroidForegroundServiceEnabled": true,
+        "motionUsagePermission": false
+      }
     ],
     "experiments": {
       "typedRoutes": true,
