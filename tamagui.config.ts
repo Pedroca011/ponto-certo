@@ -59,6 +59,14 @@ export const tamaguiConfig = createTamagui({
       borderColor: '#1E293B',      // color/border/subtle
       borderColorHover: '#334155', // color/border/strong
       accent: '#3B82F6',           // Azul Urbano
+      artespBg: 'rgba(14, 165, 233, 0.18)',
+      artespText: '#7DD3FC',
+      sptransBg: 'rgba(225, 29, 72, 0.18)',
+      sptransText: '#FDA4AF',
+      sbcBg: 'rgba(245, 158, 11, 0.18)',
+      sbcText: '#FCD34D',
+      metroBg: 'rgba(139, 92, 246, 0.18)',
+      metroText: '#C4B5FD',
     },
     light: {
       ...defaultConfig.themes.light,
@@ -74,6 +82,14 @@ export const tamaguiConfig = createTamagui({
       borderColor: '#E2E8F0',      // color/border/subtle
       borderColorHover: '#CBD5E1', // color/border/strong
       accent: '#2563EB',           // Azul Urbano Diurno
+      artespBg: '#E0F2FE',
+      artespText: '#1D4ED8',
+      sptransBg: '#FFE4E6',
+      sptransText: '#BE123C',
+      sbcBg: '#FEF3C7',
+      sbcText: '#B45309',
+      metroBg: '#EDE9FE',
+      metroText: '#6D28D9',
     },
   },
 });
