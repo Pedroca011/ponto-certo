@@ -15,6 +15,7 @@ export function useLocationPermission() {
   const [isLoading, setIsLoading] = useState(false);
 
   const refresh = useCallback(async () => {
+    setIsLoading(true);
     const nextPermissions = await getLocationPermissions();
     setPermissions(nextPermissions);
     setIsLoading(false);
@@ -28,17 +29,19 @@ export function useLocationPermission() {
       if (nextState === "active") {
         refresh();
       }
-      return () => subscription.remove();
     });
+    return () => subscription.remove();
   }, [refresh]);
 
   const requestForeground = useCallback(async () => {
+    setIsLoading(true);
     const result = await requestForegroundLocationPermission();
     await refresh();
     return result;
   }, [refresh]);
 
   const requestBackground = useCallback(async () => {
+    setIsLoading(true);
     const result = await requestBackgroundLocationPermission();
     await refresh();
     return result;

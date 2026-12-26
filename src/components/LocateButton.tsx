@@ -1,10 +1,15 @@
 import { Button, useTheme } from "tamagui";
 import { FontAwesome6 } from "@expo/vector-icons";
 
-export function LocateButton() {
+interface LocateButtonProps {
+  onPress: () => void;
+}
+
+export function LocateButton({ onPress }: LocateButtonProps) {
   const theme = useTheme();
   return (
     <Button
+      onPress={onPress}
       rounded={"full"}
       p={10}
       w={42}
