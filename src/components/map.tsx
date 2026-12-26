@@ -5,6 +5,7 @@ import {
 } from "@maplibre/maplibre-react-native";
 import { useColorScheme } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { LocateButton } from "./LocateButton";
 
 const MAP_STYLES = {
   light: "https://tiles.openfreemap.org/styles/liberty",
@@ -43,6 +44,7 @@ export function MapComponent() {
         }}
       />
       <NativeUserLocation />
+      <LocateButton />
     </Map>
   );
 }
